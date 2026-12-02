@@ -40,7 +40,25 @@ It has been a beautiful, exciting, and interesting journey of learning, experime
 I independently designed this workflow for evaluating research papers, identifying research gaps and new problems, setting and checking categories, and deciding how relevant findings should influence the original idea and its design. I worked out the decision logic, connections, and branches myself. The diagram below is my own workflow design.
 
 <img width="2257" height="1373" alt="research paper" src="https://github.com/user-attachments/assets/8bca191e-5a9a-46b9-be4d-2a10210c2d16" />
+### Engineering Idea Classification
 
+I planned the four classifications used to evaluate engineering ideas based on their real-world possibility, technological readiness, and resource constraints.
+
+1. **REALITY_MADE_POSSIBLE_WITH_AVAILABLE_RESOURCES**  
+   Buildable today. The required technology exists, and resources, cost, and scale are reasonable, with no major blockers.
+
+2. **POSSIBLE_BUT_ADVANCED_TECH_NEEDED**  
+   The physics and underlying logic are sound, but a specific technology does not exist yet. It cannot be achieved simply by investing more money.
+
+3. **POSSIBLE_BUT_BLOCKED_BY_RESOURCES**  
+   The technology already exists, but implementation is restricted by cost, scale, materials, infrastructure, time, legal, or political constraints.
+
+4. **NOT_POSSIBLE**  
+   Violates known physical laws or is genuinely impossible. This classification should be rare.
+
+### Planning of Judgement & Design Rules
+
+I also planned the judgement rules for engineering feasibility and the design rules governing the D0-D8 process, defining the logic, conditions, constraints, and decision-making principles that guide how these stages operate.
 
 ![My independently designed research-paper evaluation and research-gap workflow](research-workflow-diagram.webp)
 
