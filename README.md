@@ -1,4 +1,4 @@
-<img width="2257" height="1373" alt="research paper" src="https://github.com/user-attachments/assets/197e1af2-96ae-4f67-82c2-76932f05c06c" /># Unified Engineering AI Project
+# Unified Engineering AI Project
 
 An auditable pipeline that takes an engineering idea from a problem statement to a consolidated engineering design: research evidence first, then a feasibility verdict, then design generation , each stage gated by the previous one.
 
@@ -45,6 +45,7 @@ I independently designed this workflow for evaluating research papers, identifyi
 ![My independently designed research-paper evaluation and research-gap workflow](research-workflow-diagram.webp)
 
 ---
+
 
 | Folder | What it is | Stack |
 | --- | --- | --- |
